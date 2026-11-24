@@ -1,16 +1,24 @@
 
 <main>
   <h1>Shop</h1>
-
-  {{#each products}}
-    <article>
+  <div class="container flex-wrap d-flex justify-content-between ">
+    {{#each products}}
+    <article class="card" >
       <img src="{{image}}" alt="{{alt}}" width="300">
-      <h2>{{name}}</h2>
+      <div class="card-body">
+        <h2 class="card-header">{{name}}</h2>
       <p>Product ID: {{id}}</p>
       <p>Category: {{category}}</p>
 {{!-- note euro is a helper function that formats the price as a euro currency string --}}
       <p>Price: {{euro price}}</p>
       <button type="button" data-add-to-cart="{{id}}">Add to cart</button>
-    </article>
+    
+
+      </div>
+      </article>
   {{/each}}
+
+  </div>
+
+  
 </main>
