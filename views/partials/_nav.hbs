@@ -9,13 +9,9 @@
           <span class="navbar-toggler-icon"></span>
      </button>
      
-     <div class="collapse navbar-collapse" id="navbarNav">
+     <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
 
-          <ul class="navbar-nav">
-
-               <li class="nav-item">
-                    <a class='nav-link {{#if state.home}}active{{/if}}' href='/'>Home</a>
-               </li>     
+          <ul class="navbar-nav">  
                <li class="nav-item">
                     <a class='nav-link {{#if state.shop}}active{{/if}}' href='/shop'>Shop</a>
                </li>
@@ -24,11 +20,18 @@
                     <a class='nav-link {{#if state.contact}}active{{/if}}' href='/contact'>Contact</a>
                </li>
                {{!-- cart.js puts the number of items into data-cart-count --}}
+               
+
+          </ul>
+          <ul class="navbar-nav">
+               <li  class="nav-item">
+                    <a class='nav-link {{#if state.cart}}active{{/if}}' href='/account'>Account</a>
+               </li>
                <li  class="nav-item">
                     <a class='nav-link {{#if state.cart}}active{{/if}}' href='/cart'>Cart (<span data-cart-count>0</span>)</a>
                </li>
-
           </ul>
+
 
      </div>
      
