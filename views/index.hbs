@@ -1,7 +1,22 @@
 <main>
-    <div class="">
-        <h1>Home Page</h1>
-        <p>Welcome to the home page of our application!</p>
-    </div>
-    
+	<header>
+		<div class="text-center my-5">
+			<h1>Slime Shop</h1>
+			<p>The place for all your slimey needs</p>
+		</div>
+	</header>
+
+	<article>
+		<h2 class="text-center">Popular Items</h2>
+		<div class="d-flex justify-content-around">
+            {{#each products}}
+                {{#if (equal popular true)}}
+                    {{> _productCard}}
+                {{/if}}
+            
+            {{/each}}
+
+		</div>
+	</article>
+
 </main>

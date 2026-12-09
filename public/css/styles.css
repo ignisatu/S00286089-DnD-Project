@@ -1,35 +1,44 @@
-form * {
-    padding-bottom: 2px;
+* {
+	box-sizing: border-box;
+	color: var(--text_colour);
+	font-family: var(--font_main);
 }
 
-:root{
-    --background-color: #F1E1C8;
+form * {
+	padding-bottom: 2px;
+}
 
+:root {
+	--background: #f0e1c8;
+	--surface: #ffffff;
+	--text_colour: #424f73;
+	--text_colour_on_colour: #ffffff;
+	--primary: #de4f85;
+	--secondary: #23b9cd;
+
+	--font_main: "Sniglet";
 }
 
 .navbar {
-    --bs-navbar-padding-x: 1rem;
-   
-    background-color: var(--background-color);
+	--bs-navbar-padding-x: 50px;
+
+	background-color: var(--background);
 }
 
 main {
-    padding: 0 2rem;
+	padding: 0 2rem;
 }
 
 .navbar-toggler {
-    --bs-navbar-toggler-border-radius: 0;
-
+	--bs-navbar-toggler-border-radius: 0;
 }
 
 .navbar i {
-    /*--bs-nav-link-font-size: 25px; fix? */
-    font-size: 35px;
+	/*--bs-nav-link-font-size: 25px; fix? */
+	font-size: 35px;
 }
 
-.btn-primary {
-    --bs-btn-bg: #47547E;
-    --bs-btn-hover-bg: #7ECAD8;
-    --bs-border-width: 0;
+.btn {
+	--bs-btn-bg: var(--primary);
+	--bs-border-width: 0;
 }
-

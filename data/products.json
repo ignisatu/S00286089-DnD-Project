@@ -1,38 +1,42 @@
 [
-  {
-    "id": "1",
-    "name": "Pink Slime",
-    "category": "Slime",
-    "description": "Smooth medium roast with notes of chocolate and caramel. 250g whole beans.",
-    "price": 12.5,
-    "image": "/images/products/Pink_Slime.webp",
-    "alt": "Pink Slime"
-  },
-  {
-    "id": "2",
-    "name": "Rock Slime",
-    "category": "Slime",
-    "description": "Bold and rich, roasted for espresso machines and moka pots. 250g whole beans.",
-    "price": 13.95,
-    "image": "/images/products/Rock_Slime.webp",
-    "alt": "Rock Slime"
-  },
-  {
-    "id": "3",
-    "name": "Tabby Slime",
-    "category": "Slime",
-    "description": "All the flavour, none of the caffeine. Swiss water processed. 250g ground.",
-    "price": 11.0,
-    "image": "/images/products/Tabby_Slime.webp",
-    "alt": "Tabby Slime"
-  },
-  {
-    "id": "4",
-    "name": "Phosphor Slime",
-    "category": "Slime",
-    "description": "All the flavour, none of the caffeine. Swiss water processed. 250g ground.",
-    "price": 11.0,
-    "image": "/images/products/Phosphor_Slime.webp",
-    "alt": "Phosphor Slime"
-  }
+	{
+		"id": "1",
+		"popular": true,
+		"name": "Pink Slime",
+		"category": "Slime",
+		"description": "Smooth medium roast with notes of chocolate and caramel. 250g whole beans.",
+		"price": 12.5,
+		"image": "/images/products/Pink_Slime.webp",
+		"alt": "Pink Slime"
+	},
+	{
+		"id": "2",
+		"popular": true,
+		"name": "Rock Slime",
+		"category": "Slime",
+		"description": "Bold and rich, roasted for espresso machines and moka pots. 250g whole beans.",
+		"price": 13.95,
+		"image": "/images/products/Rock_Slime.webp",
+		"alt": "Rock Slime"
+	},
+	{
+		"id": "3",
+		"popular": true,
+		"name": "Tabby Slime",
+		"category": "Slime",
+		"description": "All the flavour, none of the caffeine. Swiss water processed. 250g ground.",
+		"price": 11.0,
+		"image": "/images/products/Tabby_Slime.webp",
+		"alt": "Tabby Slime"
+	},
+	{
+		"id": "4",
+		"popular": false,
+		"name": "Phosphor Slime",
+		"category": "Slime",
+		"description": "All the flavour, none of the caffeine. Swiss water processed. 250g ground.",
+		"price": 11.0,
+		"image": "/images/products/Phosphor_Slime.webp",
+		"alt": "Phosphor Slime"
+	}
 ]
