@@ -1,4 +1,35 @@
 form * {
     padding-bottom: 2px;
+}
+
+:root{
+    --background-color: #F1E1C8;
 
 }
+
+.navbar {
+    --bs-navbar-padding-x: 1rem;
+   
+    background-color: var(--background-color);
+}
+
+main {
+    padding: 0 2rem;
+}
+
+.navbar-toggler {
+    --bs-navbar-toggler-border-radius: 0;
+
+}
+
+.navbar i {
+    /*--bs-nav-link-font-size: 25px; fix? */
+    font-size: 35px;
+}
+
+.btn-primary {
+    --bs-btn-bg: #47547E;
+    --bs-btn-hover-bg: #7ECAD8;
+    --bs-border-width: 0;
+}
+
