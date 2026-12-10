@@ -47,12 +47,23 @@ main {
 	--bs-border-width: 0;
 }
 
-.card{
+.card {
 	margin-bottom: 15px;
 	--bs-card-border-radius: 5px;
 	--bs-border-width: 3px;
 }
 
-.form-control:focus{
-	--
+.form-control:focus {
+	box-shadow: none;
+
+	--bs-border-color: var(--secondary);
+	--bs-border-width: 3px;
+	border: var(--bs-border-width) solid var(--bs-border-color);
+}
+
+.form-signin {
+	width: 100%;
+	max-width: 430px;
+	padding: 15px;
+	margin: auto;
 }

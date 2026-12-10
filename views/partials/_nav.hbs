@@ -20,7 +20,7 @@
                     <a class='nav-link {{#if state.contact}}active{{/if}}' href='/contact'>Contact</a>
                </li>
                {{!-- cart.js puts the number of items into data-cart-count --}}
-               
+
 
           </ul>
           <ul class="navbar-nav">
@@ -28,13 +28,13 @@
 
                     <!-- icon version, only displays if navigation bar is fully visable -->
                     <a class='nav-link
-                    {{#if state.cart}}active{{/if}}
+                    {{#if state.account}}active{{/if}}
                     d-none d-lg-block'
                     href='/account'><i class="bi bi-person-fill"></i></a>
 
                      <!-- text version, only displays if dropdown menu is active -->
                      <a class='nav-link
-                    {{#if state.cart}}active{{/if}}
+                    {{#if state.account}}active{{/if}}
                     d-lg-none'
                     href='/account'>Account</i></a>
                </li>
