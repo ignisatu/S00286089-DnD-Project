@@ -1,13 +1,16 @@
 <main>
+	<h1>{{product.name}}</h1>
+	<article class="container">
+		<div class="row">
+			<div class="col-12 col-md-4">
+				<img class="img-fluid" src="{{product.image}}" alt="{{product.alt}}" />
+			</div>
+		</div>
 
-
-  <article class="">
-    <img src="{{product.image}}" alt="{{product.alt}}">
-    <h1>{{product.name}}</h1>
-    <p>Category: {{product.category}}</p>
-    <p>{{product.description}}</p>
-    <p>Price: {{euro product.price}}</p>
-    <button type="button" data-add-to-cart="{{product.id}}">Add to cart</button>
-    <p data-cart-message aria-live="polite"></p>
-  </article>
+		<p>Category: {{product.category}}</p>
+		<p>{{product.description}}</p>
+		<p>Price: {{euro product.price}}</p>
+		<button class="btn btn-primary" type="button" data-add-to-cart="{{product.id}}">Add to cart</button>
+		<p data-cart-message aria-live="polite"></p>
+	</article>
 </main>

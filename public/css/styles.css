@@ -39,6 +39,11 @@ main {
 	/*--bs-nav-link-font-size: 25px; fix? */
 	font-size: 35px;
 }
+.cart-num {
+	color: var(--background);
+	position: absolute;
+	transform: translate(-23px, 16px);
+}
 
 .btn {
 	--bs-btn-bg: var(--primary);

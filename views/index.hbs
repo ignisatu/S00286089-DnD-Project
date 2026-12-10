@@ -1,4 +1,4 @@
-<main class="pt-4">
+<main>
 	<header>
 		<div class="text-center my-5">
 			<h1>Slime Shop</h1>
@@ -8,11 +8,11 @@
 
 	<article>
 		<h2 class="text-center">Popular Items</h2>
-		<div class="d-flex justify-content-around">
+		<div class="d-flex flex-wrap justify-content-around">
 			{{#each products}}
 				{{#if (equal popular true)}}
 					{{> _productCard}}
-			{{/if}}
+				{{/if}}
 
 			{{/each}}
 
