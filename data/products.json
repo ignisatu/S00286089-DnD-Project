@@ -38,5 +38,35 @@
 		"price": 11.0,
 		"image": "/images/products/Phosphor_Slime.webp",
 		"alt": "Phosphor Slime"
+	},
+	{
+		"id": "5",
+		"popular": false,
+		"name": "Cuberry",
+		"category": "Food",
+		"description": "All the flavour, none of the caffeine. Swiss water processed. 250g ground.",
+		"price": 11.0,
+		"image": "/images/products/Cuberry.webp",
+		"alt": "Cuberry"
+	},
+	{
+		"id": "6",
+		"popular": false,
+		"name": "Heart Beat",
+		"category": "Food",
+		"description": "All the flavour, none of the caffeine. Swiss water processed. 250g ground.",
+		"price": 11.0,
+		"image": "/images/products/Heart_Beet.webp",
+		"alt": "Heart Beet"
+	},
+	{
+		"id": "7",
+		"popular": false,
+		"name": "Stony Hen",
+		"category": "Food",
+		"description": "All the flavour, none of the caffeine. Swiss water processed. 250g ground.",
+		"price": 11.0,
+		"image": "/images/products/Stony_hen.webp",
+		"alt": "Stony Hen"
 	}
 ]
