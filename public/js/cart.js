@@ -30,6 +30,7 @@ function cartItemHTML(product, qty) {
           </div>
 
           <div class="col-md-3 col-lg-2">
+	    	<label for="qty-${product.id}">Quantity</label>
             <input type="number" id="qty-${product.id}" min="1" max="99" value="${qty}" data-qty="${product.id}"
             class="form-control">
           </div>
@@ -76,7 +77,7 @@ function cartSummaryHTML(total) {
 function checkoutSummaryHTML(total) {
 	return `
 	<div class="">
-		<h4>Total: <strong>${euro(total)}</strong></h4>
+		<h3>Total: <strong>${euro(total)}</strong></h3>
 	</div>`;
 }
 

@@ -2,7 +2,7 @@
 	<h1>Checkout</h1>
 	<div class="row px-4">
 		<div class="col-lg-5 order-lg-2">
-			<h3>Cart Items</h3>
+			<h2>Cart Items</h2>
 			<div id="checkout-items">
 
 			</div>
@@ -12,7 +12,7 @@
 		<div class="col-lg-7 order-lg-1">
 
 			<form>
-				<h3>Billing Address</h3>
+				<h2>Billing Address</h2>
 				<div class="row">
 					<div class="col-12 col-md-6">
 						<div class="mb-3">
@@ -60,18 +60,22 @@
 
 				</div>
 				<hr class="mb-4" />
-				<h3>Fake Payment</h3>
+				<h2>Fake Payment</h2>
 
-				<div class="form-check">
-					<input class="form-check-input" type="radio" name="cardTypeRadios" id="credit_card" value="credit_card" />
-					<label class="form-check-label" for="credit_card">Credit Card</label>
+				<fieldset>
+					<legend class="small">Select card type</legend>
+					<div class="form-check">
+						<input class="form-check-input" type="radio" name="cardTypeRadios" id="credit_card" value="credit_card" />
+						<label class="form-check-label" for="credit_card">Credit Card</label>
 
-				</div>
-				<div class="form-check">
-					<input class="form-check-input" type="radio" name="cardTypeRadios" id="debit_card" value="debit_card" />
-					<label class="form-check-label" for="debit_card">Debit Card</label>
+					</div>
+					<div class="form-check">
+						<input class="form-check-input" type="radio" name="cardTypeRadios" id="debit_card" value="debit_card" />
+						<label class="form-check-label" for="debit_card">Debit Card</label>
 
-				</div>
+					</div>
+				</fieldset>
+
 				<div class="row mt-2 mb-2">
 					<div class="col-12 col-md-6">
 						<label for="card-name">Name on Card</label>

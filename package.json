@@ -1,7 +1,11 @@
 {
   "dependencies": {
+    "compression": "^1.8.2",
     "express": "^5.2.1",
     "express-handlebars": "^9.0.1",
     "node": "^26.14.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
   }
 }

@@ -3,6 +3,9 @@ const express = require("express");
 // load handlebars
 const exphbs = require("express-handlebars");
 
+// load compression gzip
+const compression = require("compression");
+
 // instantiate express
 const app = express();
 
@@ -39,7 +42,13 @@ app.set("views", "views");
 
 // where to find static files - css, images, js
 
-app.use(express.static("public"));
+app.use(compression());
+app.use(
+	express.static("public", {
+		maxAge: "1d",
+		immutable: false,
+	}),
+);
 
 // home page or home route
 app.get("/", (req, res) => {
