@@ -1,11 +1,24 @@
 <main>
 	<h1>{{product.name}}</h1>
 	<article class="container">
-		<div class="row">
+		<div class="row"> <!-- ADJUST -->
 			<div class="col-12 col-md-4">
-				<img class="img-fluid" src="{{product.image}}" alt="{{product.alt}}" />
+				<picture>
+			<img
+				class="card-img-top"
+				src="{{product.imageMedium}}"
+				alt="{{product.alt}}"
+				srcset="{{product.imageSmall}} 400w,
+				{{product.imageMedium}} 800w,
+				{{product.imageBig}} 1200w"
+				sizes="(max-width: 576px) 320px,
+					(max-width: 992px) 45vw,
+					33vw"
+			/>
 			</div>
+			
 		</div>
+		
 
 		<p>Category: {{product.category}}</p>
 		<p>{{product.description}}</p>

@@ -1,52 +1,51 @@
 <main>
 	<h1>Checkout</h1>
 	<div class="row px-4">
-		<div class="col-md-4 order-md-2">
+		<div class="col-lg-5 order-lg-2">
 			<h3>Cart Items</h3>
-			<div  id="checkout-items">
-				
+			<div id="checkout-items">
 
 			</div>
 
 		</div>
-		
-		<div class="col-md-8 order-md-1">
+
+		<div class="col-lg-7 order-lg-1">
 
 			<form>
 				<h3>Billing Address</h3>
 				<div class="row">
 					<div class="col-12 col-md-6">
-						<div class="form-group">
+						<div class="mb-3">
 							<label for="firstName">First Name</label>
-							<input id="firstName" class="form-control" type="text" placeholder="First" />
+							<input id="firstName" class="form-control" type="text" placeholder="First" required />
 						</div>
 					</div>
 					<div class="col-12 col-md-6">
-						<div class="form-group">
+						<div class="mb-3">
 							<label for="lastName">Last Name</label>
-							<input id="lastName" class="form-control" type="text" placeholder="Last" />
+							<input id="lastName" class="form-control" type="text" placeholder="Last" required />
 
 						</div>
 					</div>
 
 				</div>
-				<div class="form-group">
+				<div class="mb-3">
 					<label for="emailInput">Email</label>
-					<input type="email" class="form-control" id="emailInput" placeholder="your@email.com" />
+					<input type="email" class="form-control" id="emailInput" placeholder="your@email.com" required />
 				</div>
-				<div class="form-group">
+				<div class="mb-3">
 					<label for="address1">Address</label>
-					<input type="text" class="form-control" id="address1" placeholder="1234 main St" />
+					<input type="text" class="form-control" id="address1" placeholder="1234 main St" required />
 				</div>
-				<div class="form-group">
-					<label for="address2">Address</label>
+				<div class="mb-3">
+					<label for="address2">Address Line 2</label>
 					<input type="text" class="form-control" id="address2" placeholder="Apartment / Suite" />
 				</div>
 				<div class="row">
 					<div class="col-12 col-md-6">
 						<label for="country">Area</label>
 						<select class="form-select" id="country">
-							<option>...</option>
+
 							<option>Dry Reef</option>
 							<option>Moss Blanket</option>
 							<option>Indigo Quarry</option>
@@ -56,7 +55,7 @@
 					</div>
 					<div class="col-12 col-md-6">
 						<label for="zip">Zip</label>
-						<input id="zip" class="form-control" type="text" placeholder="A12 B2CD" />
+						<input id="zip" class="form-control" type="text" placeholder="A12 B2CD" required />
 					</div>
 
 				</div>
@@ -76,32 +75,30 @@
 				<div class="row mt-2 mb-2">
 					<div class="col-12 col-md-6">
 						<label for="card-name">Name on Card</label>
-						<input type="text" class="form-control" id="card-name" placeholder="Full Name" />
+						<input type="text" class="form-control" id="card-name" placeholder="Full Name" required />
 						<small class="text-muted">Full name as displayed on card</small>
 					</div>
 					<div class="col-12 col-md-6">
 						<label for="card-number">Card Number</label>
-						<input type="text" class="form-control" id="card-number" placeholder="1234 5678 9012 3456" />
+						<input type="text" class="form-control" id="card-number" placeholder="1234 5678 9012 3456" required />
+					</div>
 				</div>
 				<div class="row mb-2">
 					<div class="col-12 col-md-6">
 						<label for="card-expiration">Expiration</label>
-						<input type="text" class="form-control" id="card-expiration" placeholder="MM/YY" />
+						<input type="text" class="form-control" id="card-expiration" placeholder="MM/YY" required />
 					</div>
 					<div class="col-12 col-md-6">
 						<label for="card-cvv">CVV</label>
-						<input type="text" class="form-control" id="card-cvv" placeholder="123" />
+						<input type="text" class="form-control" id="card-cvv" placeholder="123" required />
 					</div>
 				</div>
-				
-			<button class="btn btn-primary mt-4 m-auto w-50">Place Order</button>
+
+				<button class="btn btn-primary mt-4 m-auto d-block w-50">Place Order</button>
 			</form>
 
-
 		</div>
-		
-		
 
 	</div>
-	
+
 </main>

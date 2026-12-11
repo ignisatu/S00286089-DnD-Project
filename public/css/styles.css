@@ -106,3 +106,7 @@ main {
 	background-color: var(--secondary);
 	border-color: var(--secondary);
 }
+
+.product-link {
+	color: var(--text_colour);
+}

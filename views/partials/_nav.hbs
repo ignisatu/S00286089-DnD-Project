@@ -1,11 +1,11 @@
 
-<nav class="navbar navbar-expand-lg navbar-light">
+<nav class="navbar navbar-expand-lg">
      <a class="navbar-brand" href="/">Slime Shop</a>
 
      <button
      class="navbar-toggler" type="button"
-     data-toggle="collapse" data-target="#navbarNav"
-     aria-controls="navbarNav" aria-expanded="false">
+     data-bs-toggle="collapse" data-bs-target="#navbarNav"
+     aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
      </button>
      
@@ -33,26 +33,29 @@
                     <a class='nav-link
                     {{#if state.account}}active{{/if}}
                     d-none d-lg-block'
+                    aria-label="Account"
                     href='/account'><i class="bi bi-person-fill"></i></a>
 
                      <!-- text version, only displays if dropdown menu is active -->
                      <a class='nav-link
                     {{#if state.account}}active{{/if}}
                     d-lg-none'
-                    href='/account'>Account</i></a>
+                    href='/account'>Account</a>
                </li>
                <li  class="nav-item">
                     <!-- icon version, only displays if navigation bar is fully visable -->
                     <a class='nav-link
                               {{#if state.cart}}active{{/if}}
                               d-none d-lg-block'
-                               href='/cart'><i class="bi bi-bag-fill"></i><span class="cart-num text-center" data-cart-count>0</span></a>
+                               href='/cart'
+                               aria-label="Cart"
+                               ><i class="bi bi-bag-fill"></i><span class="cart-num text-center" data-cart-count>0</span></a>
 
                     <!-- text version, only displays if dropdown menu is active -->
                     <a class='nav-link
                               {{#if state.cart}}active{{/if}}
                               d-lg-none'
-                               href='/cart'>Cart - <span data-cart-count>0</span></a>
+                               href='/cart'>Cart - <span class="cart-text-num" data-cart-count>0</span></a>
                </li>
           </ul>
 
