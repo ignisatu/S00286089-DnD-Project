@@ -6,8 +6,9 @@
 		"category": "Slime",
 		"description": "Smooth medium roast with notes of chocolate and caramel. 250g whole beans.",
 		"price": 12.5,
-		"image": "/images/products/Pink_Slime.webp",
-		"imageMobile": "/images/products/Pink_Slime_Mobile.png",
+		"imageSmall": "/images/products/pink/Pink_Slime_Small.webp",
+		"imageMedium": "/images/products/pink/Pink_Slime_Medium.webp",
+		"imageBig": "/images/products/pink/Pink_Slime_Big.webp",
 		"alt": "Pink Slime"
 	},
 	{
@@ -17,7 +18,9 @@
 		"category": "Slime",
 		"description": "Bold and rich, roasted for espresso machines and moka pots. 250g whole beans.",
 		"price": 13.95,
-		"image": "/images/products/Rock_Slime.webp",
+		"imageSmall": "/images/products/rock/Rock_Slime_Small.webp",
+		"imageMedium": "/images/products/rock/Rock_Slime_Medium.webp",
+		"imageBig": "/images/products/rock/Rock_Slime_Big.webp",
 		"alt": "Rock Slime"
 	},
 	{
@@ -27,7 +30,9 @@
 		"category": "Slime",
 		"description": "All the flavour, none of the caffeine. Swiss water processed. 250g ground.",
 		"price": 11.0,
-		"image": "/images/products/Tabby_Slime.webp",
+		"imageSmall": "/images/products/tabby/Tabby_Slime_Small.webp",
+		"imageMedium": "/images/products/tabby/Tabby_Slime_Medium.webp",
+		"imageBig": "/images/products/tabby/Tabby_Slime_Big.webp",
 		"alt": "Tabby Slime"
 	},
 	{
@@ -37,7 +42,9 @@
 		"category": "Slime",
 		"description": "All the flavour, none of the caffeine. Swiss water processed. 250g ground.",
 		"price": 11.0,
-		"image": "/images/products/Phosphor_Slime.webp",
+		"imageSmall": "/images/products/phosphor/Phosphor_Slime_Small.webp",
+		"imageMedium": "/images/products/phosphor/Phosphor_Slime_Medium.webp",
+		"imageBig": "/images/products/phosphor/Phosphor_Slime_Big.webp",
 		"alt": "Phosphor Slime"
 	},
 	{
@@ -47,17 +54,21 @@
 		"category": "Food",
 		"description": "All the flavour, none of the caffeine. Swiss water processed. 250g ground.",
 		"price": 11.0,
-		"image": "/images/products/Cuberry.webp",
+		"imageSmall": "/images/products/cuberry/Cuberry_Small.webp",
+		"imageMedium": "/images/products/cuberry/Cuberry_Medium.webp",
+		"imageBig": "/images/products/cuberry/Cuberry_Big.webp",
 		"alt": "Cuberry"
 	},
 	{
 		"id": "6",
-		"popular": false,
+		"popular": true,
 		"name": "Heart Beat",
 		"category": "Food",
 		"description": "All the flavour, none of the caffeine. Swiss water processed. 250g ground.",
 		"price": 11.0,
-		"image": "/images/products/Heart_Beet.webp",
+		"imageSmall": "/images/products/heart_beet/Heart_Beet_Small.webp",
+		"imageMedium": "/images/products/heart_beet/Heart_Beet_Medium.webp",
+		"imageBig": "/images/products/heart_beet/Heart_Beet_Big.webp",
 		"alt": "Heart Beet"
 	},
 	{
@@ -67,7 +78,9 @@
 		"category": "Food",
 		"description": "All the flavour, none of the caffeine. Swiss water processed. 250g ground.",
 		"price": 11.0,
-		"image": "/images/products/Stony_hen.webp",
+		"imageSmall": "/images/products/stony/Stony_Hen_Small.webp",
+		"imageMedium": "/images/products/stony/Stony_Hen_Medium.webp",
+		"imageBig": "/images/products/stony/Stony_Hen_Big.webp",
 		"alt": "Stony Hen"
 	}
 ]

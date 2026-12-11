@@ -1,14 +1,19 @@
-<article class="card" style="max-width: 20rem;">
+<article class="card" style="max-width: 18rem;">
 
+	<picture>
+		<source media="(max-width: 576px)" srcset="{{imageSmall}}" />
 
-	<img
-	class="card-img-top"
-	src="{{image}}"
-	alt="Image of {{alt}}"
-	srcset="{{imageMobile}} 400w, {{image}} 900w, {{image}} 1200w"
-	sizes="(max-width: 576px) 100vw, (max-width: 992px) 45vw, 33vw"
-	/>
-
+		<img
+			class="card-img-top"
+			src="{{imageMedium}}"
+			alt="Image of {{alt}}"
+			srcset="{{imageSmall}} 400w,
+                    {{imageMedium}} 800w,
+			  {{imageLarge}} 1200w"
+			sizes="(max-width: 576px) 320px,
+				(max-width: 992px) 45vw,
+				33vw"
+		/>
 	</picture>
 	<div class="card-body">
 		<a href="/product/{{id}}" class="h2 card-title">{{name}}</a>
