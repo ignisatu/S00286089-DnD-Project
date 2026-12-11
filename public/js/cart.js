@@ -21,7 +21,7 @@ function cartItemHTML(product, qty) {
         <div class="row d-flex justify-content-between align-items-center">
 
           <div class="col-md-2">
-            <img src="${product.image}" class=img-fluid alt="">
+            <img src="${product.imageSmall}" class=img-fluid alt="">
           </div>
 
           <div class="col-md-4 col-lg-3">

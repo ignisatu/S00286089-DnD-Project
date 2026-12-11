@@ -1,4 +1,14 @@
 <article class="card" style="max-width: 18rem;">
+	<!--
+	<img
+		class="card-img-top"
+		src="{{imageMedium}}"
+		alt="Image of {{alt}}"
+		srcset="{{imageSmall}} 400w,
+                    {{imageMedium}} 800w,
+			  {{imageBig}} 1200w"
+	/>
+	-->
 
 	<picture>
 		<source media="(max-width: 576px)" srcset="{{imageSmall}}" />
@@ -9,12 +19,14 @@
 			alt="Image of {{alt}}"
 			srcset="{{imageSmall}} 400w,
                     {{imageMedium}} 800w,
-			  {{imageLarge}} 1200w"
+			  {{imageBig}} 1200w"
 			sizes="(max-width: 576px) 320px,
 				(max-width: 992px) 45vw,
 				33vw"
 		/>
+
 	</picture>
+
 	<div class="card-body">
 		<a href="/product/{{id}}" class="h2 card-title">{{name}}</a>
 		<p class="card-text">Product ID: {{id}}</p>

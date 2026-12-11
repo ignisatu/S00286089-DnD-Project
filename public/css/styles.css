@@ -1,7 +1,7 @@
 * {
 	box-sizing: border-box;
 	color: var(--text_colour);
-	font-family: var(--font_main);
+	--bs-body-font-family: var(--font_main);
 }
 
 form * {
@@ -32,17 +32,20 @@ main {
 }
 
 .navbar-toggler {
-	--bs-navbar-toggler-border-radius: 0;
+	border: none;
+	--bs-navbar-toggler-focus-width: 0;
 }
 
 .navbar i {
 	/*--bs-nav-link-font-size: 25px; fix? */
 	font-size: 35px;
 }
+
 .cart-num {
 	color: var(--background);
 	position: absolute;
-	transform: translate(-23px, 16px);
+	transform: translate(-33px, 16px);
+	width: 30px;
 }
 
 .btn {
@@ -78,4 +81,28 @@ main {
 	max-width: 730px;
 	padding: 15px;
 	margin: auto;
+}
+
+.form-control::placeholder {
+	opacity: 0.7;
+}
+
+.placeholder {
+	opacity: 0.7;
+}
+
+.custom-select {
+	font-family: var(--font_main);
+}
+
+.form-select:focus {
+	box-shadow: none;
+	--bs-border-color: var(--secondary);
+	--bs-border-width: 3px;
+	border: var(--bs-border-width) solid var(--bs-border-color);
+}
+
+.form-check-input:checked {
+	background-color: var(--secondary);
+	border-color: var(--secondary);
 }
