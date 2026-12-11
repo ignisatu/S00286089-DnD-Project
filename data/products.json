@@ -7,6 +7,7 @@
 		"description": "Smooth medium roast with notes of chocolate and caramel. 250g whole beans.",
 		"price": 12.5,
 		"image": "/images/products/Pink_Slime.webp",
+		"imageMobile": "/images/products/Pink_Slime_Mobile.png",
 		"alt": "Pink Slime"
 	},
 	{

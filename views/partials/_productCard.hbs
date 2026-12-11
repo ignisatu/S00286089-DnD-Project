@@ -1,5 +1,15 @@
-<article class="card" style="width: 18rem;">
-	<img class="card-img-top" src="{{image}}" alt=" image of {{alt}}" />
+<article class="card" style="max-width: 20rem;">
+
+
+	<img
+	class="card-img-top"
+	src="{{image}}"
+	alt="Image of {{alt}}"
+	srcset="{{imageMobile}} 400w, {{image}} 900w, {{image}} 1200w"
+	sizes="(max-width: 576px) 100vw, (max-width: 992px) 45vw, 33vw"
+	/>
+
+	</picture>
 	<div class="card-body">
 		<a href="/product/{{id}}" class="h2 card-title">{{name}}</a>
 		<p class="card-text">Product ID: {{id}}</p>

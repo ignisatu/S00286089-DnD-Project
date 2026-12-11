@@ -78,7 +78,7 @@ app.get("/product/:id", (req, res) => {
 
 	// no match - send a 404 page instead
 	if (!product) {
-		const head = { title: "Product not found" };
+		const head = { title: "Product not found", message: "This product does not exist" };
 		return res.status(404).render("404", { head });
 	}
 
@@ -109,12 +109,29 @@ app.get("/account", (req, res) => {
 	res.render("account", { state, head });
 });
 
+app.get("/register", (req, res) => {
+	const state = { cart: true };
+	const head = { title: "Register" };
+	res.render("register", { state, head });
+});
+
+app.get("/about", (req, res) => {
+	const state = { cart: true };
+	const head = { title: "About us" };
+	res.render("about", { state, head });
+});
+
 // sends the product list as JSON so cart.js can look up
 // names, prices and images for the ids stored in the cart
 // e.g. GET /api/products returns the whole products array
 // this is not rendered instead it returns data to the browser in JSON format
 app.get("/api/products", (req, res) => {
 	res.json(products);
+});
+
+app.all("/*splat", (req, res) => {
+	const head = { title: "Page not found", message: "This page does not exist" };
+	return res.status(404).render("404", { head });
 });
 
 // Start the server
