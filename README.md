@@ -8,9 +8,12 @@ The project is a online store that sells slimes and food from the game Slime Ran
 The site is build using express, handlebars, and bootstrap. It uses Gzip to compress the files sent. The project includes minified files.
 
 
+
 # Setup
 - install libraries required
 npm install
 - run the server
 node app.js
 
+
+The site is designed to be mobile-friendly and it accessible.
